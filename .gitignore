@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+.hf-cache/
+*.egg-info/
+logs/
+runs/
+evaluation_results/
+*.pyc
+__pycache__/

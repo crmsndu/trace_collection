@@ -1,0 +1,29 @@
+[project]
+name = "trace-collection"
+version = "0.1.0"
+description = "Collect Claude Code trajectories on SWE-bench Verified"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4",
+    "chardet",
+    "datasets",
+    "docker",
+    "ghapi",
+    "GitPython",
+    "modal",
+    "pre-commit",
+    "python-dotenv",
+    "requests",
+    "rich",
+    "tenacity",
+    "tqdm",
+    "unidiff",
+]
+
+[tool.uv.sources]
+swebench = { path = "../SWE-bench", editable = true }
+
+[dependency-groups]
+dev = [
+    "swebench",
+]
