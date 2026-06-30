@@ -814,11 +814,6 @@ def main() -> None:
     if "ANTHROPIC_API_KEY" not in os.environ or not os.environ["ANTHROPIC_API_KEY"]:
         raise RuntimeError("ANTHROPIC_API_KEY must be set in the current environment.")
 
-    os.environ.setdefault("HF_HOME", str((Path.cwd() / ".hf-cache").resolve()))
-    os.environ.setdefault(
-        "HF_DATASETS_CACHE",
-        str((Path.cwd() / ".hf-cache" / "datasets").resolve()),
-    )
     add_swebench_to_path(args.swebench_path)
     namespace = args.namespace if args.namespace != "" else None
     client = docker.from_env()

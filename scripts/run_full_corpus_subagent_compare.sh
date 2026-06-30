@@ -1,11 +1,8 @@
 #!/usr/bin/env bash
 set -uo pipefail
 
-cd /usr/scratch/zdu90/projects/trace_collection || exit 1
+cd "${TRACE_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}" || exit 1
 
-export UV_CACHE_DIR=/usr/scratch/zdu90/projects/trace_collection/.uv-cache
-export HF_HOME=/usr/scratch/zdu90/projects/trace_collection/.hf-cache
-export HF_DATASETS_CACHE=/usr/scratch/zdu90/projects/trace_collection/.hf-cache/datasets
 export HF_DATASETS_OFFLINE=1
 
 FORCE_RUN_ID=verified-full-c8-subagent-encourage-force-nobare-noweb-v1

@@ -4,6 +4,8 @@
 *.egg-info/
 logs/
 runs/
+data/
 evaluation_results/
+evals/
 *.pyc
 __pycache__/
